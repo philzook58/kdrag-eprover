@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kdrag-eprover"
+version = "3.5.1"
+description = "The E theorem prover, packaged as a platform wheel"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "GPL-2.0-or-later"
+keywords = ["automated-theorem-proving", "eprover", "tptp"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Mathematics",
+]
+
+[project.urls]
+Homepage = "https://www.eprover.org/"
+Source = "https://github.com/eprover/eprover/tree/E-3.5.1"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+packages = ["eprover"]
+include-package-data = false
