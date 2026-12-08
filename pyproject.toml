@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "kdrag-eprover"
-version = "3.5.1"
+version = "3.5.15"
 description = "The E theorem prover, packaged as a platform wheel"
 readme = "README.md"
 requires-python = ">=3.9"
@@ -17,7 +17,7 @@ classifiers = [
 
 [project.urls]
 Homepage = "https://www.eprover.org/"
-Source = "https://github.com/eprover/eprover/tree/E-3.5.1"
+Source = "https://github.com/eprover/eprover/tree/E-3.5.15"
 
 [tool.setuptools]
 package-dir = {"" = "src"}
