@@ -1,7 +1,12 @@
 import subprocess
+from importlib.metadata import version
 
 from eprover import eprover_path
 
+
+expected_version = version("kdrag-eprover")
+reported_version = subprocess.check_output([eprover_path, "--version"], text=True)
+assert reported_version.startswith(f"E {expected_version}-ho "), reported_version
 
 problem = """\
 fof(fact, axiom, p(a)).

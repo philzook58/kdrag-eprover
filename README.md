@@ -1,6 +1,6 @@
 # kdrag-eprover
 
-[E 3.5.1](https://github.com/eprover/eprover/tree/E-3.5.1) with higher-order
+[E 3.5.15](https://github.com/eprover/eprover/tree/E-3.5.15) with higher-order
 logic support, packaged in Python wheels.
 
 ```sh
@@ -27,4 +27,4 @@ Build locally with:
 uv build
 ```
 
-Licensed under [GPL-2.0-or-later](https://github.com/eprover/eprover/blob/E-3.5.1/COPYING).
+Licensed under [GPL-2.0-or-later](https://github.com/eprover/eprover/blob/E-3.5.15/COPYING).

@@ -7,14 +7,14 @@ from setuptools import Distribution, setup
 from setuptools.command.bdist_wheel import bdist_wheel as _bdist_wheel
 from setuptools.command.build_py import build_py as _build_py
 
-EPROVER_REF = "E-3.5.1"
+EPROVER_REF = "E-3.5.15"
 
 
 def get_eprover_binary():
     if binary := os.environ.get("EPROVER_BINARY"):
         return Path(binary)
 
-    source = Path("build/eprover-source").resolve()
+    source = Path(f"build/eprover-source-{EPROVER_REF}").resolve()
     if not source.exists():
         subprocess.run(
             [
